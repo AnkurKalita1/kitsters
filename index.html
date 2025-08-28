@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DIY Shadu Mati Ganpati Kit — Kitsters</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta name="description" content="DIY Shadu Mati Ganpati Kit — natural clay, eco-friendly, perfect for DIY festive activities.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Kitsters logo" class="logo" />
+        <span class="brand-title">Kitsters</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Collections</a>
+        <a href="#">Bestsellers</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="cart.html" class="cart-link" aria-label="Go to cart">Cart <span id="cart-count" class="cart-count">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <div class="product-grid">
+      <!-- Left: Gallery -->
+      <section class="gallery">
+        <div class="main-image">
+          <img id="mainProductImage" src="assets/product-1.jpg" alt="DIY Shadu Mati Ganpati Kit - Main view">
+        </div>
+        <div class="thumbs" role="group" aria-label="Product thumbnails">
+          <button class="thumb" data-src="assets/product-1.jpg"><img src="assets/product-1.jpg" alt="thumb 1"></button>
+          <button class="thumb" data-src="assets/product-2.jpg"><img src="assets/product-2.jpg" alt="thumb 2"></button>
+          <button class="thumb" data-src="assets/product-3.jpg"><img src="assets/product-3.jpg" alt="thumb 3"></button>
+        </div>
+      </section>
+
+      <!-- Right: Product details -->
+      <section class="product-details" aria-labelledby="productTitle">
+        <h1 id="productTitle" class="product-title">DIY Shadu Mati Ganpati Kit</h1>
+
+        <div class="meta">
+          <div class="rating" aria-label="4.8 out of 5 stars">★ 4.8 &nbsp; (245)</div>
+          <div class="sku">SKU: KS-GANPATI-01</div>
+        </div>
+
+        <div class="price-row">
+          <div class="price">₹499</div>
+          <div class="old-price">₹599</div>
+          <div class="discount">Save 17%</div>
+        </div>
+
+        <p class="short-desc">Natural shadu clay kit — non-toxic, kid-safe, and perfect for a creative DIY Ganpati making experience at home.</p>
+
+        <ul class="benefits">
+          <li>✅ 100% natural clay</li>
+          <li>✅ Includes paints & tools</li>
+          <li>✅ Kid-safe & biodegradable</li>
+        </ul>
+
+        <form id="addToCartForm" class="purchase-form" aria-label="Purchase form">
+          <label for="qty" class="visually-hidden">Quantity</label>
+          <div class="qty-wrap">
+            <button type="button" id="qtyDec" class="qty-btn" aria-label="Decrease quantity">−</button>
+            <input id="qty" name="quantity" type="number" min="1" value="1" class="qty-input" />
+            <button type="button" id="qtyInc" class="qty-btn" aria-label="Increase quantity">+</button>
+          </div>
+
+          <div class="cta-row">
+            <button id="addToCartBtn" class="btn btn-primary" type="submit">Add to Cart</button>
+            <button id="buyNowBtn" class="btn btn-ghost" type="button">Buy Now</button>
+          </div>
+        </form>
+
+        <div class="trust-row">
+          <div class="trust-item">🚚 Free shipping over ₹499</div>
+          <div class="trust-item">🧼 Non-toxic material</div>
+          <div class="trust-item">♻️ Eco-friendly packaging</div>
+        </div>
+
+        <hr>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="details">Product Details</button>
+          <button class="tab" data-tab="howto">How to Use</button>
+          <button class="tab" data-tab="shipping">Shipping & Returns</button>
+        </div>
+
+        <div class="tab-content" id="details">
+          <h3>About this kit</h3>
+          <p>This DIY Shadu Mati Ganpati Kit contains pre-measured natural clay, paints, brushes, and simple, illustrated instructions. Ideal for beginners and children with adult supervision.</p>
+          <ul>
+            <li>Kit contents: Natural shadu clay, 4 paint pots, 1 brush, 1 modeling tool, instruction booklet</li>
+            <li>Net Weight: 250g</li>
+            <li>Made in India</li>
+          </ul>
+        </div>
+
+        <div class="tab-content hidden" id="howto">
+          <h3>How to use</h3>
+          <ol>
+            <li>Open the kit and knead the clay for 2 minutes.</li>
+            <li>Shape the Ganpati using the template provided.</li>
+            <li>Let it air dry for 24–48 hours, then paint.</li>
+          </ol>
+        </div>
+
+        <div class="tab-content hidden" id="shipping">
+          <h3>Shipping & Returns</h3>
+          <p>Standard shipping 3-7 business days. Returns accepted within 7 days if unopened.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Related -->
+    <section class="related container">
+      <h2>People also loved</h2>
+      <div class="related-grid">
+        <article class="product-card">
+          <img src="assets/product-2.jpg" alt="Related product 1">
+          <h4>Mini Paint Set</h4>
+          <div class="card-price">₹149</div>
+        </article>
+        <article class="product-card">
+          <img src="assets/product-3.jpg" alt="Related product 2">
+          <h4>Modeling Tool Kit</h4>
+          <div class="card-price">₹99</div>
+        </article>
+        <article class="product-card">
+          <img src="assets/product-1.jpg" alt="Related product 3">
+          <h4>Natural Clay Refill</h4>
+          <div class="card-price">₹249</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile sticky add-to-cart bar -->
+  <div id="mobileSticky" class="mobile-sticky hidden" aria-hidden="true">
+    <div class="sticky-info">
+      <div class="sticky-title">DIY Shadu Mati Ganpati Kit</div>
+      <div class="sticky-price">₹499</div>
+    </div>
+    <div class="sticky-actions">
+      <button id="stickyAdd" class="btn btn-primary">Add</button>
+      <a href="cart.html" class="btn btn-ghost">Cart</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Kitsters</strong>
+        <p>Eco-friendly DIY kits for creative makers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — Kitsters</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Kitsters logo" class="logo" />
+        <span class="brand-title">Kitsters</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Continue shopping</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Shopping cart</h1>
+    <div id="cartContainer" class="cart-grid">
+      <!-- Cart items will be rendered by JS -->
+    </div>
+
+    <aside class="order-summary">
+      <h3>Order summary</h3>
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="subtotal">₹0</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="shippingCost">Free</span>
+      </div>
+      <div class="summary-row total">
+        <strong>Total</strong>
+        <strong id="total">₹0</strong>
+      </div>
+
+      <a id="proceedBtn" class="btn btn-primary block" href="checkout.html">Proceed to Checkout</a>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Kitsters</strong></div>
+      <div class="footer-links">
+        <a href="#">Help</a>
+        <a href="#">Returns</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

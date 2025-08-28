@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — Kitsters</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/logo.svg" alt="Kitsters logo" class="logo" />
+        <span class="brand-title">Kitsters</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container checkout-grid">
+    <section class="checkout-form">
+      <h1>Checkout</h1>
+      <form id="checkoutForm" novalidate>
+        <fieldset>
+          <legend>Shipping information</legend>
+          <label>Full name
+            <input name="name" required />
+          </label>
+          <label>Phone
+            <input name="phone" required />
+          </label>
+          <label>Address
+            <textarea name="address" rows="3" required></textarea>
+          </label>
+          <label>City
+            <input name="city" required />
+          </label>
+          <label>PIN code
+            <input name="pincode" required />
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Payment</legend>
+          <label><input type="radio" name="payment" value="cod" checked /> Cash on Delivery</label>
+          <label><input type="radio" name="payment" value="upi" /> UPI / Netbanking</label>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Place Order</button>
+      </form>
+      <div id="orderMsg" class="order-msg hidden" role="status"></div>
+    </section>
+
+    <aside class="order-summary">
+      <h3>Order summary</h3>
+      <div id="checkoutItems"></div>
+      <div class="summary-row total">
+        <strong>Total</strong>
+        <strong id="checkoutTotal">₹0</strong>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Kitsters</strong></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
